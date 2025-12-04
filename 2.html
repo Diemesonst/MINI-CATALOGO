@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Móveis</title>
+
+    <style>
+        /* ======== ESTILOS GERAIS ======== */
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f5f5;
+        }
+
+        header {
+            background: #2c3e50;
+            padding: 20px;
+            color: #fff;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 0;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover, nav .active {
+            background: #1abc9c;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(#1abc9c, #16a085);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        /* CARDS */
+        .categorias {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: #fff;
+            width: 280px;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            background: #1abc9c;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #148f77;
+        }
+
+        /* SEÇÃO DOS MÓVEIS */
+        .produtos {
+            padding: 30px;
+            display: none;
+        }
+
+        .produtos h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .item {
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
+
+        .item img {
+            width: 100%;
+            border-radius: 10px;
+        }
+    </style>
+
+</head>
+<body>
+
+<header>
+    <h1>Catálogo de Móveis</h1>
+    <nav>
+        <ul>
+            <li><a href="#" class="active" onclick="mostrar('home')">Início</a></li>
+            <li><a href="#" onclick="mostrar('quarto')">Quarto</a></li>
+            <li><a href="#" onclick="mostrar('sala')">Sala</a></li>
+            <li><a href="#" onclick="mostrar('cozinha')">Cozinha</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+    <h2>Bem-vindo ao nosso catálogo</h2>
+    <p>Escolha uma categoria acima para explorar nossos móveis.</p>
+</section>
+
+<!-- CARDS -->
+<section id="home-categorias" class="categorias">
+    <div class="card" onclick="mostrar('quarto')">
+        <h3>Quarto</h3>
+        <a class="btn">Ver móveis</a>
+    </div>
+
+    <div class="card" onclick="mostrar('sala')">
+        <h3>Sala</h3>
+        <a class="btn">Ver móveis</a>
+    </div>
+
+    <div class="card" onclick="mostrar('cozinha')">
+        <h3>Cozinha</h3>
+        <a class="btn">Ver móveis</a>
+    </div>
+</section>
+
+<!-- QUARTO -->
+<section id="quarto" class="produtos">
+    <h2>Móveis para Quarto</h2>
+    <div class="grid">
+        <div class="item">
+            <img src="imagens-quarto/img.quarto/4242244_Guarda_Roupa_Casal_100_MDF_Madesa_Royale_3_Portas_de_Correr_13908263_z.webp" alt="Guarda_Roupa_Casal_Harvard_3_Porta">
+            <p>Guarda-Roupa Ele e Ela</p>
+        </div>
+        <div class="item">
+            <img src="imagens-quarto/img.quarto/4746648_Guarda_Roupa_Casal_Ele_e_Ela_8_Portas_8_Prateleiras_13870878_z.webp" alt="Guarda_Roupa_Casal_Ele_e_Ela_8_Portas_8_Prateleiras_13870878_z">
+            <p>Guarda-Roupa Panamá</p>
+        </div>
+        <div class="item">
+            <img src="imagens-quarto/img.quarto/4985461_Guarda_Roupa_Casal_Panama_6_Portas_2_Gavetas_Off_White_Nogueira_Panorama_Moveis_30903687_z.webp" alt="Guarda_Roupa_Casal_Panama_6_Portas_2_">
+            <p>Guarda-Roupa Harvard Off White</p>
+        </div>
+    </div>
+</section>
+
+<!-- SALA -->
+<section id="sala" class="produtos">
+    <h2>Móveis para Sala</h2>
+    <div class="grid">
+        <div class="item">
+            <img src="imagens-sala/img.sala/4588216_Conjunto_Sala_de_Jantar_Cintia_Madesa_Mesa_Tampo_de_Madeira_com_4_Cadeiras_Rustic_Crema_Perola_13909575_z.webp" alt="Conjunto_Sala_de_Jantar_Cintia">
+            <p>Mesa Sala de Jantar Cintia</p>
+        </div>
+    </div>
+</section>
+
+<!-- COZINHA -->
+<section id="cozinha" class="produtos">
+    <h2>Móveis para Cozinha</h2>
+    <div class="grid">
+        <div class="item">
+            <img src="imagens-cozinha/img.cozinha/0001.webp">
+            <p>Cozinha Compacta Modelo X</p>
+        </div>
+    </div>
+</section>
+
+<!-- JAVASCRIPT -->
+<script>
+    function mostrar(secao) {
+        // Esconde tudo
+        document.querySelectorAll(".produtos, .hero, .categorias").forEach(s => s.style.display = "none");
+
+        // Mostra cada seção específica
+        if (secao === "home") {
+            document.querySelector(".hero").style.display = "block";
+            document.querySelector(".categorias").style.display = "flex";
+        } else {
+            document.getElementById(secao).style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>
